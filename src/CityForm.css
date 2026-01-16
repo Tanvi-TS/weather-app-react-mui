@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+}
+
+.weather-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+    width: 100%;
+    max-width: 420px;
+}
+
+.weather-card {
+    background: #fcf2fa;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+.result-card {
+    margin-top: 10px;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.hero-title {
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+    color: #333;
+}
+
+.hero-subtitle {
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    color: #666;
+}
+
+.search-area {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.search-btn {
+    min-width: 100px;
+    border-radius: 8px;
+}
